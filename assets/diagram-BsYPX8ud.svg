@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="A markdown file becomes a page">
+  <rect width="800" height="400" fill="#0a0910"/>
+  <g font-family="Helvetica Neue, Arial, sans-serif" font-size="22" text-anchor="middle">
+    <rect x="50" y="145" width="200" height="110" rx="16" fill="#14102a" stroke="#cfc3ff" stroke-width="2"/>
+    <text x="150" y="207" fill="#ecebf3">index.md</text>
+    <rect x="300" y="145" width="200" height="110" rx="16" fill="#14102a" stroke="#7b788d" stroke-width="2"/>
+    <text x="400" y="207" fill="#ecebf3">bun run build</text>
+    <rect x="550" y="145" width="200" height="110" rx="16" fill="#14102a" stroke="#cfc3ff" stroke-width="2"/>
+    <text x="650" y="207" fill="#ecebf3">/projects/…</text>
+  </g>
+  <g stroke="#a9a6b9" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M262 200h26m-10-10l10 10l-10 10"/>
+    <path d="M512 200h26m-10-10l10 10l-10 10"/>
+  </g>
+</svg>

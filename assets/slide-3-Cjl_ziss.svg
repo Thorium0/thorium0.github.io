@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Slide three">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7a3a74"/>
+      <stop offset="1" stop-color="#1a0e19"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g)"/>
+  <circle cx="640" cy="120" r="150" fill="#ffc3ec" opacity="0.18"/>
+  <circle cx="150" cy="380" r="110" fill="#ffc3ec" opacity="0.12"/>
+  <rect x="60" y="60" width="680" height="330" rx="24" fill="none" stroke="#ffc3ec" stroke-opacity="0.45" stroke-width="3"/>
+  <text x="400" y="235" fill="#ecebf3" font-family="Helvetica Neue, Arial, sans-serif" font-size="64" font-weight="600" text-anchor="middle">Slide three</text>
+  <text x="400" y="290" fill="#ffc3ec" font-family="Helvetica Neue, Arial, sans-serif" font-size="26" text-anchor="middle">a placeholder image</text>
+</svg>
